@@ -1,0 +1,5 @@
+{
+  "name": "Bursa İnci Diş Kliniği - Modern Gülüş Tasarımı",
+  "description": "Bursa'da modern teknoloji ve uzman kadrosuyla hizmet veren, implant, ortodonti ve estetik diş hekimliği odaklı diş kliniği.",
+  "requestFramePermissions": ["geolocation"]
+}
